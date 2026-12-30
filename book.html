@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Book a visit | Clinic Name</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Book a dental appointment on WhatsApp.">
+<meta name="robots" content="noindex"><!-- Remove this line on a real client site -->
+<meta name="theme-color" content="#33201a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Book a visit | Clinic Name">
+<meta property="og:description" content="Book a dental appointment on WhatsApp.">
+<meta property="og:image" content="preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="baloo2.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sample">Sample website. Your clinic name, team, prices and contact details go here.</div>
+<header>
+<a class="brand" href="index.html"><svg width="30" height="32" viewBox="0 0 100 104" aria-hidden="true"><path fill="var(--dark)" d="M50 12C38 2 12 4 10 34c-1 18 8 26 11 44 2 12 5 20 11 20 9 0 6-30 18-30s9 30 18 30c6 0 9-8 11-20 3-18 12-26 11-44C88 4 62 2 50 12Z"/></svg>Clinic Name</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav">
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="about.html">About</a>
+<a href="book.html" aria-current=page class=btn>Book a visit</a>
+</nav>
+</header>
+<main>
+<section class="band tint"><h1>Book a visit</h1><p>Fill this in and we'll write the WhatsApp message for you. Your visit is confirmed when the clinic replies.</p></section>
+<section class="band"><div class="two"><div><h2>Your details</h2><form id="booking" novalidate>
+<div><label for="name">Your name</label><input id="name" maxlength="80" autocomplete="name" aria-describedby="e-name"><p class="err" id="e-name" role="alert"></p></div>
+<div><label for="treat">Treatment</label><select id="treat"></select></div>
+<div><label for="date">Preferred date</label><input id="date" type="date" aria-describedby="e-date"><p class="err" id="e-date" role="alert"></p></div>
+<fieldset><legend>Preferred time</legend><div class="slots" id="slots"></div><p class="err" id="e-slot" role="alert"></p></fieldset>
+<div><label for="note">Anything we should know? (optional)</label><textarea id="note" maxlength="400" rows="3"></textarea></div></form></div>
+<div><h2>Your message</h2><div class="msg" id="preview"></div><div class="row"><a class="btn" id="send" href="https://wa.me/" target="_blank" rel="noopener">Open WhatsApp</a><button class="btn line" id="copy" type="button">Copy message</button></div><p>Nothing is sent until you press send in WhatsApp.</p></div></div></section>
+</main>
+<footer class="band"><div class="two">
+<div><h3>Clinic Name</h3><p>Clinic address</p><p>Clinic phone number</p></div>
+<div><a href="services.html">Treatments and costs</a><a href="about.html">Hours and location</a></div>
+<div><a href="book.html">Book a visit</a><a href="index.html#faq">Common questions</a></div>
+</div></footer>
+<script src="script.js"></script>
+</body>
+</html>

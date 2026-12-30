@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dental clinic sample website</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sample dental clinic website with cost estimates and WhatsApp booking.">
+<meta name="robots" content="noindex"><!-- Remove this line on a real client site -->
+<meta name="theme-color" content="#33201a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dental clinic sample website">
+<meta property="og:description" content="Sample dental clinic website with cost estimates and WhatsApp booking.">
+<meta property="og:image" content="preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="baloo2.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sample">Sample website. Your clinic name, team, prices and contact details go here.</div>
+<header>
+<a class="brand" href="index.html"><svg width="30" height="32" viewBox="0 0 100 104" aria-hidden="true"><path fill="var(--dark)" d="M50 12C38 2 12 4 10 34c-1 18 8 26 11 44 2 12 5 20 11 20 9 0 6-30 18-30s9 30 18 30c6 0 9-8 11-20 3-18 12-26 11-44C88 4 62 2 50 12Z"/></svg>Clinic Name</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav">
+<a href="index.html" aria-current=page>Home</a>
+<a href="services.html">Services</a>
+<a href="about.html">About</a>
+<a href="book.html" class=btn>Book a visit</a>
+</nav>
+</header>
+<main>
+<section class="band hero">
+<svg viewBox="0 0 1400 700" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<defs><linearGradient id="w" x2="0" y2="1"><stop stop-color="var(--water)"/><stop offset="1" stop-color="var(--dark)"/></linearGradient>
+<linearGradient id="t" x2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="var(--soft)"/></linearGradient><clipPath id="c"><path d="M50 12C38 2 12 4 10 34c-1 18 8 26 11 44 2 12 5 20 11 20 9 0 6-30 18-30s9 30 18 30c6 0 9-8 11-20 3-18 12-26 11-44C88 4 62 2 50 12Z"/></clipPath></defs>
+<g class="sun"><circle cx="1070" cy="400" r="330" fill="var(--halo)"/><circle cx="1070" cy="400" r="250" fill="var(--mid)"/>
+<g transform="translate(870 180) scale(4)"><path fill="url(#t)" d="M50 12C38 2 12 4 10 34c-1 18 8 26 11 44 2 12 5 20 11 20 9 0 6-30 18-30s9 30 18 30c6 0 9-8 11-20 3-18 12-26 11-44C88 4 62 2 50 12Z"/><path clip-path="url(#c)" fill="var(--shade)" d="M76 0c8 40-6 60-8 104h40V0Z"/><path d="M22 34c0-10 5-17 13-19" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g></g>
+<path fill="var(--hill)" d="M0 520c160-34 300-30 440-8s250 20 380 8v60H0Z"/>
+<path fill="url(#w)" d="M0 548c180-26 330 22 520 4s300-30 480-6 280 14 400-4v158H0Z"/>
+<path fill="var(--dark)" d="M0 612c200 24 330-20 560-4s420 26 840-10v102H0Z"/>
+<g fill="none" stroke="var(--light)" stroke-width="5" stroke-linecap="round"><path d="M960 580h210M1010 602h130M930 626h90M1090 632h120"/></g>
+<g><path fill="var(--ink)" d="M560 566h150l-26 34h-98Z"/><path fill="#fff" d="M628 556V430l-58 126Z"/><path fill="var(--dark)" d="M638 556V452l50 104Z"/></g>
+</svg>
+<div class="txt"><h1>Gentle dental care, close to home</h1>
+<p>See the likely cost before you visit, then book on WhatsApp in under a minute.</p>
+<div class="row"><a class="btn" href="book.html">Book a visit</a><a class="btn alt" href="services.html">Estimate my cost</a></div>
+<span class="status" id="status">Open Monday to Saturday</span></div></section>
+<section class="band"><h2>What brings you in?</h2><p>Pick the closest one to see where a visit usually starts.</p><div class="pick"><div class="asks" id="asks"></div><div class="answer" aria-live="polite"><h3 id="a-name">Start with a check-up</h3><p id="a-why">The dentist looks first, then explains your options.</p><div class="big" id="a-price">Rs 2,500 per visit</div><a class="btn" id="a-book" href="book.html">Book this visit</a></div></div></section>
+<section class="band tint"><h2>What most people come in for</h2>
+<p class="stale" hidden>Prices may have changed. The clinic will confirm the cost.</p><div class="prices" id="main-prices"></div><div class="row"><a class="btn line" href="services.html">See all treatments</a></div></section>
+<section class="band"><div class="two"><div><h2>Book without a phone call</h2><p>Choose a day and time here. The site writes the message, you send it on WhatsApp, and the clinic replies to confirm.</p><div class="row"><a class="btn" href="book.html">Choose a time</a></div></div><div class="chat"><small>Example chat</small><p class="me">Hello, I would like to book a check-up on Monday at 5 pm.</p><p class="them">Monday at 5 pm is free. Shall we book it for you?</p><p class="me">Yes please. I'm a little nervous.</p><p class="them">That's fine. We'll explain each step first.</p></div></div></section>
+<section class="band sea"><div class="two"><div><h2>Nervous about the dentist?</h2><p>Tell us in your booking message. We will explain each step first, and you can raise a hand to pause at any time.</p></div>
+<div><h2>In pain today?</h2><p>Call the clinic and ask for the next free slot. If your face is swelling, or you have trouble breathing or swallowing, go to a hospital emergency department straight away.</p></div></div></section>
+<section class="band"><div class="two"><div><h2>Opening hours</h2><table class="hours"><tbody id="hours"></tbody></table></div><div><h2>Find us</h2><p>The clinic address, directions, parking and nearest landmark go here.</p><div class="row"><a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Karachi" target="_blank" rel="noopener">Open in Google Maps</a></div></div></div></section>
+<section class="band tint" id="faq"><div class="two"><div><h2>Common questions</h2><p>Can't find your answer? Add your question to the booking message.</p></div><div>
+<details open><summary>Is the online estimate the final price?</summary><p>No. It adds up our standard prices. The dentist confirms the final cost after looking at your teeth, before any treatment starts.</p></details>
+<details><summary>Can I bring my child?</summary><p>Yes. Mention their age in the booking note so that we can plan enough time.</p></details>
+<details><summary>How do I pay?</summary><p>Cash, card or bank transfer at the clinic. You pay nothing online.</p></details>
+<details><summary>What happens to the details I type?</summary><p>They stay in your browser tab until you send the message yourself on WhatsApp. This site does not store them.</p></details>
+<details><summary>How do I change my appointment?</summary><p>Reply in the same WhatsApp chat with a new day and time.</p></details>
+</div></div></section>
+</main>
+<footer class="band"><div class="two">
+<div><h3>Clinic Name</h3><p>Clinic address</p><p>Clinic phone number</p></div>
+<div><a href="services.html">Treatments and costs</a><a href="about.html">Hours and location</a></div>
+<div><a href="book.html">Book a visit</a><a href="index.html#faq">Common questions</a></div>
+</div></footer>
+<script src="script.js"></script>
+</body>
+</html>

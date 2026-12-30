@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>About | Clinic Name</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The team, first visit, opening hours and location.">
+<meta name="robots" content="noindex"><!-- Remove this line on a real client site -->
+<meta name="theme-color" content="#33201a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="About | Clinic Name">
+<meta property="og:description" content="The team, first visit, opening hours and location.">
+<meta property="og:image" content="preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="baloo2.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sample">Sample website. Your clinic name, team, prices and contact details go here.</div>
+<header>
+<a class="brand" href="index.html"><svg width="30" height="32" viewBox="0 0 100 104" aria-hidden="true"><path fill="var(--dark)" d="M50 12C38 2 12 4 10 34c-1 18 8 26 11 44 2 12 5 20 11 20 9 0 6-30 18-30s9 30 18 30c6 0 9-8 11-20 3-18 12-26 11-44C88 4 62 2 50 12Z"/></svg>Clinic Name</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav">
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="about.html" aria-current=page>About</a>
+<a href="book.html" class=btn>Book a visit</a>
+</nav>
+</header>
+<main>
+<section class="band tint"><h1>About the clinic</h1><p>A short introduction to the clinic goes here: when it opened, who it looks after and what patients can expect.</p></section>
+<section class="band"><h2>The people you'll meet</h2><p>Photos, names and verified qualifications go here.</p><div class="team">
+<div><svg viewBox="0 0 300 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="300" height="260" fill="var(--mid)"/><path fill="var(--dark)" d="M84 130c0-60 28-88 66-88s66 28 66 88c0 40 12 60 20 80H64c8-20 20-40 20-80Z"/><path fill="#fff" d="M50 260c4-60 44-78 100-78s96 18 100 78Z"/><path fill="#c98a63" d="M130 150h40v36c-8 16-32 16-40 0Z"/><ellipse cx="150" cy="122" rx="42" ry="50" fill="#c98a63"/><path fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" d="M135 142c8 9 22 9 30 0"/><circle cx="135" cy="118" r="4" fill="var(--ink)"/><circle cx="165" cy="118" r="4" fill="var(--ink)"/><path fill="var(--dark)" d="M106 112c4-34 22-46 44-46s40 12 44 46c10-46-14-66-44-66s-54 20-44 66Z"/></svg><h3>Dentist name</h3><p>Check-ups, fillings and children's visits</p></div>
+<div><svg viewBox="0 0 300 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="300" height="260" fill="var(--water)"/><path fill="#fff" d="M50 260c4-60 44-78 100-78s96 18 100 78Z"/><path fill="#a96f4b" d="M130 150h40v36c-8 16-32 16-40 0Z"/><ellipse cx="150" cy="122" rx="42" ry="50" fill="#a96f4b"/><path fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" d="M135 142c8 9 22 9 30 0"/><circle cx="135" cy="118" r="4" fill="var(--ink)"/><circle cx="165" cy="118" r="4" fill="var(--ink)"/><path fill="#1d1512" d="M106 110c-8-46 16-62 46-62s52 20 42 62c-4-20-14-28-22-30-22 6-46 4-54 2-6 6-10 14-12 28Z"/></svg><h3>Dentist name</h3><p>Root canals, crowns and extractions</p></div>
+<div><svg viewBox="0 0 300 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="300" height="260" fill="var(--light)"/><path fill="#3a221a" d="M96 170c-14-80 10-124 54-124s68 44 54 124Z"/><path fill="var(--dark)" d="M50 260c4-60 44-78 100-78s96 18 100 78Z"/><path fill="#d9a07a" d="M130 150h40v36c-8 16-32 16-40 0Z"/><ellipse cx="150" cy="122" rx="42" ry="50" fill="#d9a07a"/><path fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" d="M135 142c8 9 22 9 30 0"/><circle cx="135" cy="118" r="4" fill="var(--ink)"/><circle cx="165" cy="118" r="4" fill="var(--ink)"/><path fill="#3a221a" d="M106 116c2-36 20-50 44-50s42 14 44 50c-14-12-30-22-38-34-10 16-30 26-50 34Z"/></svg><h3>Team member</h3><p>Front desk and WhatsApp bookings</p></div></div></section>
+<section class="band tint"><h2>Your first visit</h2><ol class="steps"><li><h3>Say hello</h3><p>Tell us what's bothering you and about any medicines or allergies.</p></li><li><h3>Check-up</h3><p>The dentist looks at your teeth and gums, with an X-ray if needed.</p></li><li><h3>Your options</h3><p>We explain what can be done, what can wait and what each choice costs.</p></li><li><h3>You decide</h3><p>Start that day, book another visit or take time to think.</p></li></ol></section>
+<section class="band"><div class="two"><div><h2>Opening hours</h2><table class="hours"><tbody id="hours"></tbody></table></div><div><h2>Find us</h2><p>The clinic address, directions, parking and nearest landmark go here.</p><div class="row"><a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Karachi" target="_blank" rel="noopener">Open in Google Maps</a><a class="btn" href="book.html">Book a visit</a></div></div></div></section>
+</main>
+<footer class="band"><div class="two">
+<div><h3>Clinic Name</h3><p>Clinic address</p><p>Clinic phone number</p></div>
+<div><a href="services.html">Treatments and costs</a><a href="about.html">Hours and location</a></div>
+<div><a href="book.html">Book a visit</a><a href="index.html#faq">Common questions</a></div>
+</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
